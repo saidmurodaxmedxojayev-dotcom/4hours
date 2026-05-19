@@ -1,0 +1,313 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.orn{
+    color: yellow;
+}
+.gr{
+    color: grey;
+}
+
+.btn2{
+
+ background-color: rgba(73, 82, 106, 0.27);
+ border: none;
+border-radius: 10px;
+padding: 10px 15px;
+}
+
+body{
+    background-color: rgb(3, 0, 20);
+}
+header{
+    border-bottom: 1px solid  rgba(73, 82, 106, 0.538);
+
+    padding: 30px 0px;
+    background-color: rgba(73, 82, 106, 0.049);
+}
+
+.karopka{
+    margin: 0 auto;
+    max-width: 1285px;
+    width: 90%;
+}
+
+.karopka2{
+    max-width: 1285px;
+    width: 80%;
+    margin: 100px auto;
+}
+
+
+.btn1{
+
+ background-color: rgba(73, 82, 106, 0.27);
+ border: none;
+border-radius: 10px;
+padding: 9px 14px;
+}
+
+.blu{
+    color: blue;
+    font-size: 12px;
+    
+}
+
+.logo{
+    display: flex;
+    justify-content: start;
+    align-items: center;
+}
+
+.a1{
+     display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+ul{
+     display: flex;
+    justify-content: end;
+    gap: 10%;
+    align-items: center;
+    position: relative;
+    left: 300px;
+}
+
+a{
+    text-align: center;
+     display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 75px;
+    padding: 10px 0px;
+}
+
+.in{
+    width: 300px;
+    height: 30px;
+    padding: 10px  20px;
+ background-color: rgba(73, 82, 106, 0.27);
+ border: none;
+border-radius: 10px;
+}
+
+.he{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.a2{
+display: flex;
+    justify-content: center;
+    gap: 10%;
+
+    align-items: center;
+}
+
+.o{
+  position: relative;
+    left: 68px;
+}  
+
+a:hover{
+    border-bottom: 2px solid blue;
+        transition: 0.5s;
+
+}
+
+h1{
+    margin: 10px 0px;
+    font-size: 45px
+}
+
+button:hover{
+    background-color: blue;
+    transition: 0.5s;
+}
+
+.card{
+    background-color: rgba(73, 82, 106, 0.27);
+    height: 190px;
+    width: 21.6%;
+    margin: 20px 0px;
+    border-radius: 20px;
+    transform: translate(0)    ;
+position: relative;
+transform: scale(1 1);
+border: 1px solid  rgba(73, 82, 106, 0.538);
+}
+
+.kotta{
+    display: flex;
+    justify-content: space-between;
+    align-items:center;
+}
+
+.qator2{
+    display: flex;
+    justify-content: space-between;
+    align-items:center;
+    width: px;
+    flex-wrap: wrap;
+}
+
+.card h3, .card p{
+    margin-top: 10px;
+    margin-left: 15px;
+}
+.card p{
+    margin-top: 0px;
+    margin-left: 15px;
+}
+.card img{
+    border-radius: 20px 20px 0px 0px;
+}
+
+.card:hover{
+    cursor: pointer;
+    transform: translate(0px, -10px);
+    transition: 0.5s;
+}
+
+.i1{
+    
+    border:2px solid grey;
+}
+.chap{
+    line-height: 35px;
+    background-color:  rgba(73, 82, 106, 0.27);
+border-radius: 20px;
+padding: 20px 40px;   
+border: 1px solid  rgba(73, 82, 106, 0.538);
+}
+.w1{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px;
+}
+
+.qator1{
+     display: flex;
+    align-items: center;
+    justify-content: space-between;
+            flex-wrap: wrap;
+
+}
+.toshpolat{
+     display: flex;
+      gap: 6px;     
+      align-items: center;
+}
+
+.karopka2 button{
+    margin-top: 20px;
+}
+
+.tegi{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 4px;
+    margin-bottom: 100px;
+}
+
+footer{
+    display: flex;
+    justify-content: space-evenly;
+    flex-direction: column;
+    align-items: center;
+height: 250px;
+font-size: 12px;
+border-top: 1px solid  rgba(73, 82, 106, 0.538);
+background-color: rgba(73, 82, 106, 0.049);
+}
+
+.qafas{
+    display: flex;
+    align-items: start;
+    height: 600px;
+    justify-content:center;
+    
+}
+
+footer ul{
+     display: flex;
+    justify-content: end;
+    gap: 10%;
+    align-items: center;
+    position: relative;
+    left: 0;
+}
+
+footer .logo{
+    font-size: 20px;
+}
+
+.card img{
+    width: 100%;
+}
+
+
+@media(max-width:1241px){
+    .card{
+        width: 40%;
+        margin-bottom: 50px;
+        height: 20%;
+    }
+    .ong{
+        width: 70%;
+    }
+    
+    .qafas{
+        height: 1400px;
+    }
+}
+
+@media(max-width:888px){
+    .card{
+        width: 80%;
+        margin-bottom: 50px;
+        height: 10%;
+    }
+    .qator2{
+        width: 70%;
+        display: flex;
+        justify-content: center;
+    }
+    
+    .qator1{
+        display: flex;
+        justify-content: center;
+    }
+    .qafas{
+        height: 2540px;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
